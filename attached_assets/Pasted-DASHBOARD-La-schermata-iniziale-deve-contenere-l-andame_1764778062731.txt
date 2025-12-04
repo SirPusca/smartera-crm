@@ -1,0 +1,50 @@
+DASHBOARD:
+
+La schermata iniziale deve contenere l’andamento commerciale
+rispetto al target, ossia ogni persona deve avere un target
+settimanale / mensile di appuntamenti, preventivi e vendite e, di
+conseguenza, deve essere monitorato l’andamento di questi
+parametri di giorno in giorno, man mano che il singolo venditore
+inserisce le attività che fa (appuntamenti / preventivi / vendite).
+Il tutto dipende, ovviamente, dalla diversa pipeline commerciale
+che ha la specifica azienda per arrivare alla vendita finale (definita
+a monte), che può essere diversa, ad esempio:
+ TELEFONATA – PRIMO APP – SECONDO APP
+ TELEFONATA – APP DI VENDITA
+ MAIL/TELEFONATA – PREVENTIVO INVIATO
+ ………
+
+Il venditore, in sostanza, inserendo le varie attività
+(app/telefonate/mail/preventivi/vendite) vedrà modificarsi di
+giorno in giorno il suo andamento rispetto ai vari target definiti a
+monte.
+
+Il Manager/Supervisor dovrà poter vedere tutto di tutti.
+
+I 4 punti fondamentali del menù sono:
+ AZIENDE / CLIENTI
+L’Anagrafe clienti è il punto di partenza della compilazione del singolo
+venditore. Qui va inserita l’anagrafe completa di ogni singolo cliente: nome
+azienda, nome referente, indirizzo mail, numero telefono, indirizzo, sito web
+etc. Dovrò qui poter vedere anche lo storico delle singole attività fatte su quel
+singolo cliente (che inserirò di seguito)
+ AGENDA / APPUNTAMENTI / CONTATTI / MAIL
+Dopo aver compilato l’anagrafe (o aver ripescato un cliente già inserito nella
+stessa anagrafe), il singolo venditore (a seconda della specifica pipeline di
+vendita dell’azienda) qui deve poter inserire gli appuntamenti fatti/le
+trattative aperte. Sarebbe interessante implementare qui sia tutte le mail
+eventualmente avute con il cliente, che gli eventuali whatsapp. L’inserimento
+di un appuntamento in questa sezione, soprattutto per reti di vendita che si
+muovono nel territorio, dovrà automaticamente avere una resa grafica
+dell’appuntamento su una agenda settimanale (tipo google calendar)
+ PREVENTIVI FATTI
+Qui, ripescando dagli app/contatti/mail/telefonate (a seconda della specifica
+pipeline di vendita dell’azienda) della sezione sopra, il venditore deve poter
+inserire gli eventuali preventivi / offerte che scaturiscono dall’attività di cui
+sopra. I preventivi e le proposte dovranno avere una descrizione (magari
+diviso per le 2,3,4,5 …10 macrocategorie di prodotti e/o servizi venduti
+dall’azienda) e un valore economico (eventualmente potendo metterci dentro
+il pdf dello stesso preventivo)
+ VENDITE CONCLUSE
+Anche qui, ripescando dalla sezione sopra, il singolo venditore inserirà le
+vendite effettivamente concluse.
